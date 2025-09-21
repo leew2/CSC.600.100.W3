@@ -4,14 +4,9 @@ from sklearn.ensemble import GradientBoostingClassifier
 def ModelHandler(X_train, y_train):
     model = GradientBoostingClassifier()
     model.fit(X_train, y_train)
+    params = GetModelParams(model)
+    print ("Model Parameters: ", params)
     return model
-
-def PredictHandler(model, X_test):
-    return model.predict(X_test)
-
-def EvaluateHandler(y_test, y_pred):
-    accuracy = (y_test == y_pred).mean()
-    return accuracy
 
 def GetModelParams(model):
     return model.get_params()

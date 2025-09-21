@@ -14,3 +14,19 @@ def get_data():
     data = breast_cancer()
     df = pd.DataFrame(data.data, columns=data.feature_names)
     return df
+
+def EDA():
+    df = get_data()
+    print("First 5 rows of the dataset:")
+    print(df.head())
+    print("\nDataset Info:")
+    print(df.info())
+    print("\nStatistical Summary:")
+    print(df.describe())
+    print("\nMissing Values in Each Column:")
+    print(df.isnull().sum())
+
+    print(f"Data Preprocessed, Getting Features(X): {breast_cancer().data}")
+
+
+
