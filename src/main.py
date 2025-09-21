@@ -10,6 +10,10 @@ def main():
     model = Modelh(X_train, y_train)
     y_pred = model.predict(X_test)
     metrics = MetricH(y_test, y_pred)
+    feature_importances = model.feature_importances_
+    print("Feature Importances:")
+    for i, v in enumerate(feature_importances):
+        print(f"Feature {i}: {v}")
     print("Evaluation Metrics:")
     PrintMetrics(metrics)
 
