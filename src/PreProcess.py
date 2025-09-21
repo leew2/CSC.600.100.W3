@@ -26,7 +26,7 @@ def EDA():
     print("\nMissing Values in Each Column:")
     print(df.isnull().sum())
 
-    print(f"Data Preprocessed, Getting Features(X): {breast_cancer().data}")
+    print(f"Data Preprocessed, Getting Features(X): \n{breast_cancer().data}")
 
 
 
