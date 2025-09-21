@@ -16,8 +16,8 @@ def PrintMetrics(metrics):
     for key, value in metrics.items():
         print(f"{key}: {value}")
 
-def GetMetricNames():
-    return ['accuracy', 'precision', 'recall', 'f1_score', 'confusion_matrix']
+def GetMetricNames(metrics):
+    return list(metrics.keys())
 # Metric Functions -----------------------------------------
 
 # Advanced Metric Functions --------------------------------

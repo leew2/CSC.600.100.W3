@@ -1,4 +1,4 @@
-from sklearn.ensemble._gradient_boosting import GradientBoostingClassifier
+from sklearn.ensemble import GradientBoostingClassifier
 
 
 def ModelHandler(X_train, y_train):
